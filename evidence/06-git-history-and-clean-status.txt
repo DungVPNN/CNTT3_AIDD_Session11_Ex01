@@ -1,5 +1,6 @@
 $ git log --oneline --decorate
-049c961 (HEAD -> main) test: make booking rule tests assert real API behavior
+72d7c59 (HEAD -> main, github/main) docs: add answers, AI log and test evidence
+049c961 test: make booking rule tests assert real API behavior
 e0b4ae3 chore: initial received state
 
 $ git diff --stat e0b4ae3..049c961
@@ -7,7 +8,4 @@ $ git diff --stat e0b4ae3..049c961
  1 file changed, 42 insertions(+), 10 deletions(-)
 
 $ git status --short --branch
-## main
-?? ai-log.md
-?? answers.md
-?? evidence/
+## main...github/main
