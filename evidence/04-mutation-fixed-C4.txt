@@ -1,0 +1,55 @@
+
+> test
+> node --test
+
+TAP version 13
+# Subtest: C1: chặn đặt trùng giờ
+ok 1 - C1: chặn đặt trùng giờ
+  ---
+  duration_ms: 206.968
+  type: 'test'
+  ...
+# Subtest: C2: thiếu nội dung thì từ chối
+ok 2 - C2: thiếu nội dung thì từ chối
+  ---
+  duration_ms: 7.5435
+  type: 'test'
+  ...
+# Subtest: C3: không cho lặp quá 12 tuần
+ok 3 - C3: không cho lặp quá 12 tuần
+  ---
+  duration_ms: 6.9429
+  type: 'test'
+  ...
+# Subtest: C4: hai lịch liền kề đều được nhận
+not ok 4 - C4: hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 12.2366
+  type: 'test'
+  location: 'C:\\Users\\bk1\\Downloads\\homework-session-11-bank\\ex01\\app\\tests\\booking-rules.test.js:44:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    409 !== 201
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 201
+  actual: 409
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/bk1/Downloads/homework-session-11-bank/ex01/app/tests/booking-rules.test.js:50:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 3
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 368.1625

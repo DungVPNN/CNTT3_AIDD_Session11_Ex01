@@ -1,0 +1,13 @@
+$ git log --oneline --decorate
+049c961 (HEAD -> main) test: make booking rule tests assert real API behavior
+e0b4ae3 chore: initial received state
+
+$ git diff --stat e0b4ae3..049c961
+ tests/booking-rules.test.js | 52 ++++++++++++++++++++++++++++++++++++---------
+ 1 file changed, 42 insertions(+), 10 deletions(-)
+
+$ git status --short --branch
+## main
+?? ai-log.md
+?? answers.md
+?? evidence/

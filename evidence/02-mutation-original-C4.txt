@@ -1,0 +1,39 @@
+
+> test
+> node --test
+
+TAP version 13
+# trạng thái nhận được: 409
+# Subtest: C1: chặn đặt trùng giờ
+ok 1 - C1: chặn đặt trùng giờ
+  ---
+  duration_ms: 191.7536
+  type: 'test'
+  ...
+# Subtest: C2: thiếu nội dung thì từ chối
+ok 2 - C2: thiếu nội dung thì từ chối
+  ---
+  duration_ms: 4.0245
+  type: 'test'
+  ...
+# Subtest: C3: không cho lặp quá 12 tuần
+ok 3 - C3: không cho lặp quá 12 tuần
+  ---
+  duration_ms: 5.7201
+  type: 'test'
+  ...
+# Subtest: C4: hai lịch liền kề đều được nhận
+ok 4 - C4: hai lịch liền kề đều được nhận
+  ---
+  duration_ms: 0.4553
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 355.3127
